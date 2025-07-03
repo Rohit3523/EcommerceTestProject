@@ -12,7 +12,19 @@ function Main() {
     return (
         <View style={styles.container}>
             <Header />
-            <Tab.Navigator screenOptions={{ headerShown: false }}>
+            <Tab.Navigator
+                screenOptions={{
+                    headerShown: false,
+                    tabBarStyle: {
+                        shadowOffset: {
+                            height: 0,
+                            width: 0
+                        },
+                        shadowOpacity: 0,
+                        elevation: 0
+                    }
+                }}
+            >
                 <Tab.Screen
                     name="Home"
                     component={Home}
