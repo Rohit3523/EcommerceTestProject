@@ -15,7 +15,7 @@ function Header(){
 
     return (
         <View style={style.container}>
-            <Text style={style.title}> Ecomerce Cart</Text>
+            <Text style={style.title}>Ecommerce Cart</Text>
             <Pressable style={style.cartContainer} onPress={()=>{
                 navigation.navigate("Cart")
             }}>
